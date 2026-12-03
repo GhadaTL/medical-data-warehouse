@@ -1,7 +1,7 @@
 import os
 from lxml import etree
 
-DATA_PATH = "data/raw/pubmed_xml"
+DATA_PATH = "data/raw/"
 
 files = [
     f for f in os.listdir(DATA_PATH)
